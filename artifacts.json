@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-06",
+  "page": "https://shieldplayers.com/fivem-artifacts/",
+  "source": "https://docs.fivem.net/docs/server-download/",
+  "recommended": {
+    "build": 38435,
+    "windows": "https://cfx-downloads.akamaized.net/prod/01a23105-9ad4-74c6-a1bf-97e6515e5948/server.7z",
+    "linux": "https://cfx-downloads.akamaized.net/prod/01a23105-a67f-78e3-9b08-b9484342f464/fx.tar.xz"
+  },
+  "latest": {
+    "build": 38783,
+    "windows": "https://cfx-downloads.akamaized.net/prod/01a241a0-267e-76e7-a9c5-de7adc27f309/server.7z",
+    "linux": "https://cfx-downloads.akamaized.net/prod/01a241a0-31c5-7c40-a04e-b455d7bb57e5/fx.tar.xz"
+  },
+  "enhanced": {
+    "build": 182,
+    "windows": "https://cfx-downloads.akamaized.net/prod/01a241fc-e1f1-7c70-9946-dd8a5dd97ba9/cfx-server_win_x64.zip",
+    "linux": "https://cfx-downloads.akamaized.net/prod/01a241fc-f60a-7d1e-bf9c-09b478267a2c/cfx-server_linux_x64.tar.xz"
+  },
+  "builds": [
+    {
+      "platform": "legacy",
+      "os": "windows",
+      "branch": "recommended",
+      "build": 38435,
+      "gameBuild": 3889,
+      "file": "server.7z",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a23105-9ad4-74c6-a1bf-97e6515e5948/server.7z"
+    },
+    {
+      "platform": "legacy",
+      "os": "linux",
+      "branch": "recommended",
+      "build": 38435,
+      "gameBuild": 3889,
+      "file": "fx.tar.xz",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a23105-a67f-78e3-9b08-b9484342f464/fx.tar.xz"
+    },
+    {
+      "platform": "legacy",
+      "os": "windows",
+      "branch": "latest",
+      "build": 38783,
+      "gameBuild": 3889,
+      "file": "server.7z",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a241a0-267e-76e7-a9c5-de7adc27f309/server.7z"
+    },
+    {
+      "platform": "legacy",
+      "os": "windows",
+      "branch": "latest",
+      "build": 38781,
+      "gameBuild": 3889,
+      "file": "server.7z",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a23106-605f-79a2-9698-d124285a9e03/server.7z"
+    },
+    {
+      "platform": "legacy",
+      "os": "windows",
+      "branch": "latest",
+      "build": 38758,
+      "gameBuild": 3889,
+      "file": "server.7z",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a23106-2fed-737b-ba2b-6c6192494c5d/server.7z"
+    },
+    {
+      "platform": "legacy",
+      "os": "windows",
+      "branch": "latest",
+      "build": 38731,
+      "gameBuild": 3889,
+      "file": "server.7z",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a23105-fefe-7665-90c0-e4b7405aa815/server.7z"
+    },
+    {
+      "platform": "legacy",
+      "os": "windows",
+      "branch": "latest",
+      "build": 38621,
+      "gameBuild": 3889,
+      "file": "server.7z",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a23105-cc85-75d8-8980-f66dba58e2d1/server.7z"
+    },
+    {
+      "platform": "legacy",
+      "os": "linux",
+      "branch": "latest",
+      "build": 38783,
+      "gameBuild": 3889,
+      "file": "fx.tar.xz",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a241a0-31c5-7c40-a04e-b455d7bb57e5/fx.tar.xz"
+    },
+    {
+      "platform": "legacy",
+      "os": "linux",
+      "branch": "latest",
+      "build": 38781,
+      "gameBuild": 3889,
+      "file": "fx.tar.xz",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a23106-6b53-78ac-9777-6af1653c9844/fx.tar.xz"
+    },
+    {
+      "platform": "legacy",
+      "os": "linux",
+      "branch": "latest",
+      "build": 38758,
+      "gameBuild": 3889,
+      "file": "fx.tar.xz",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a23106-3bff-7c2f-96fd-3fa079bfbc48/fx.tar.xz"
+    },
+    {
+      "platform": "legacy",
+      "os": "linux",
+      "branch": "latest",
+      "build": 38731,
+      "gameBuild": 3889,
+      "file": "fx.tar.xz",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a23106-0a0a-776a-b2b4-89b111f7a22e/fx.tar.xz"
+    },
+    {
+      "platform": "legacy",
+      "os": "linux",
+      "branch": "latest",
+      "build": 38621,
+      "gameBuild": 3889,
+      "file": "fx.tar.xz",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a23105-d943-7b9a-afe1-a78be3a77e10/fx.tar.xz"
+    },
+    {
+      "platform": "enhanced",
+      "os": "windows",
+      "branch": null,
+      "build": 182,
+      "gameBuild": 3889,
+      "file": "cfx-server_win_x64.zip",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a241fc-e1f1-7c70-9946-dd8a5dd97ba9/cfx-server_win_x64.zip"
+    },
+    {
+      "platform": "enhanced",
+      "os": "linux",
+      "branch": null,
+      "build": 182,
+      "gameBuild": 3889,
+      "file": "cfx-server_linux_x64.tar.xz",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a241fc-f60a-7d1e-bf9c-09b478267a2c/cfx-server_linux_x64.tar.xz"
+    }
+  ],
+  "gameBuilds": [
+    {
+      "game": "fivem",
+      "build": 1,
+      "name": null,
+      "minServerBuild": null,
+      "minServerBuildExclusive": false,
+      "source": "https://docs.fivem.net/docs/server-manual/server-commands/"
+    },
+    {
+      "game": "fivem",
+      "build": 1604,
+      "name": "Arena War",
+      "minServerBuild": null,
+      "minServerBuildExclusive": false,
+      "source": "https://docs.fivem.net/docs/server-manual/server-commands/"
+    },
+    {
+      "game": "fivem",
+      "build": 2060,
+      "name": "Los Santos Summer Special",
+      "minServerBuild": null,
+      "minServerBuildExclusive": false,
+      "source": "https://docs.fivem.net/docs/server-manual/server-commands/"
+    },
+    {
+      "game": "fivem",
+      "build": 2189,
+      "name": "Cayo Perico Heist",
+      "minServerBuild": null,
+      "minServerBuildExclusive": false,
+      "source": "https://docs.fivem.net/docs/server-manual/server-commands/"
+    },
+    {
+      "game": "fivem",
+      "build": 2372,
+      "name": "Los Santos Tuners",
+      "minServerBuild": null,
+      "minServerBuildExclusive": false,
+      "source": "https://docs.fivem.net/docs/server-manual/server-commands/"
+    },
+    {
+      "game": "fivem",
+      "build": 2545,
+      "name": "The Contract",
+      "minServerBuild": null,
+      "minServerBuildExclusive": false,
+      "source": "https://docs.fivem.net/docs/server-manual/server-commands/"
+    },
+    {
+      "game": "fivem",
+      "build": 2612,
+      "name": null,
+      "minServerBuild": null,
+      "minServerBuildExclusive": false,
+      "source": "https://docs.fivem.net/docs/server-manual/server-commands/"
+    },
+    {
+      "game": "fivem",
+      "build": 2699,
+      "name": "The Criminal Enterprises",
+      "minServerBuild": 5755,
+      "minServerBuildExclusive": true,
+      "source": "https://forum.cfx.re/t/cfx-re-community-pulse-august-2022-edition/4902722"
+    },
+    {
+      "game": "fivem",
+      "build": 2802,
+      "name": "Los Santos Drug Wars",
+      "minServerBuild": null,
+      "minServerBuildExclusive": false,
+      "source": "https://docs.fivem.net/docs/server-manual/server-commands/"
+    },
+    {
+      "game": "fivem",
+      "build": 2944,
+      "name": "San Andreas Mercenaries",
+      "minServerBuild": 6514,
+      "minServerBuildExclusive": false,
+      "source": "https://forum.cfx.re/t/cfx-re-community-pulse-july-2023-edition/5129755"
+    },
+    {
+      "game": "fivem",
+      "build": 3095,
+      "name": "The Chop Shop",
+      "minServerBuild": null,
+      "minServerBuildExclusive": false,
+      "source": "https://docs.fivem.net/docs/server-manual/server-commands/"
+    },
+    {
+      "game": "fivem",
+      "build": 3258,
+      "name": "Bottom Dollar Bounties",
+      "minServerBuild": 8851,
+      "minServerBuildExclusive": false,
+      "source": "https://forum.cfx.re/t/community-pulse-june-2024/5251421"
+    },
+    {
+      "game": "fivem",
+      "build": 3407,
+      "name": "Agents of Sabotage",
+      "minServerBuild": null,
+      "minServerBuildExclusive": false,
+      "source": "https://docs.fivem.net/docs/server-manual/server-commands/"
+    },
+    {
+      "game": "fivem",
+      "build": 3570,
+      "name": "Money Fronts",
+      "minServerBuild": 16057,
+      "minServerBuildExclusive": false,
+      "source": "https://forum.cfx.re/t/support-for-gta-online-s-money-fronts-update-is-now-available/5333943"
+    },
+    {
+      "game": "fivem",
+      "build": 3751,
+      "name": "A Safehouse in the Hills",
+      "minServerBuild": 23683,
+      "minServerBuildExclusive": false,
+      "source": "https://forum.cfx.re/t/support-for-the-gta-online-a-safehouse-in-the-hills-update-is-available-now/5371288"
+    },
+    {
+      "game": "fivem",
+      "build": 3889,
+      "name": "The Kortz Center Heist",
+      "minServerBuild": 35245,
+      "minServerBuildExclusive": false,
+      "source": "https://forum.cfx.re/t/support-for-gta-online-the-kortz-center-heist-update-is-available-now/5422124"
+    },
+    {
+      "game": "redm",
+      "build": 1491,
+      "name": "September 2022 update",
+      "minServerBuild": null,
+      "minServerBuildExclusive": false,
+      "source": "https://docs.fivem.net/docs/server-manual/server-commands/"
+    }
+  ]
+}
