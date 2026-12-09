@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-09",
   "page": "https://shieldplayers.com/fivem-artifacts/",
   "source": "https://docs.fivem.net/docs/server-download/",
   "recommended": {
@@ -9,9 +9,9 @@
     "linux": "https://cfx-downloads.akamaized.net/prod/01a23105-a67f-78e3-9b08-b9484342f464/fx.tar.xz"
   },
   "latest": {
-    "build": 38783,
-    "windows": "https://cfx-downloads.akamaized.net/prod/01a241a0-267e-76e7-a9c5-de7adc27f309/server.7z",
-    "linux": "https://cfx-downloads.akamaized.net/prod/01a241a0-31c5-7c40-a04e-b455d7bb57e5/fx.tar.xz"
+    "build": 38788,
+    "windows": "https://cfx-downloads.akamaized.net/prod/01a25533-bce4-79c3-91cb-83faa190153f/server.7z",
+    "linux": "https://cfx-downloads.akamaized.net/prod/01a25533-c84d-7aff-9ebe-a9cb9f1d08a6/fx.tar.xz"
   },
   "enhanced": {
     "build": 182,
@@ -41,6 +41,33 @@
       "platform": "legacy",
       "os": "windows",
       "branch": "latest",
+      "build": 38788,
+      "gameBuild": 3889,
+      "file": "server.7z",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a25533-bce4-79c3-91cb-83faa190153f/server.7z"
+    },
+    {
+      "platform": "legacy",
+      "os": "windows",
+      "branch": "latest",
+      "build": 38787,
+      "gameBuild": 3889,
+      "file": "server.7z",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a251a2-2be4-7096-a551-c6667c3949c2/server.7z"
+    },
+    {
+      "platform": "legacy",
+      "os": "windows",
+      "branch": "latest",
+      "build": 38784,
+      "gameBuild": 3889,
+      "file": "server.7z",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a2500a-8c7b-771b-b1cc-d1649c8a34ad/server.7z"
+    },
+    {
+      "platform": "legacy",
+      "os": "windows",
+      "branch": "latest",
       "build": 38783,
       "gameBuild": 3889,
       "file": "server.7z",
@@ -57,30 +84,30 @@
     },
     {
       "platform": "legacy",
-      "os": "windows",
+      "os": "linux",
       "branch": "latest",
-      "build": 38758,
+      "build": 38788,
       "gameBuild": 3889,
-      "file": "server.7z",
-      "url": "https://cfx-downloads.akamaized.net/prod/01a23106-2fed-737b-ba2b-6c6192494c5d/server.7z"
+      "file": "fx.tar.xz",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a25533-c84d-7aff-9ebe-a9cb9f1d08a6/fx.tar.xz"
     },
     {
       "platform": "legacy",
-      "os": "windows",
+      "os": "linux",
       "branch": "latest",
-      "build": 38731,
+      "build": 38787,
       "gameBuild": 3889,
-      "file": "server.7z",
-      "url": "https://cfx-downloads.akamaized.net/prod/01a23105-fefe-7665-90c0-e4b7405aa815/server.7z"
+      "file": "fx.tar.xz",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a251a2-373c-7d07-8db6-233630db2c91/fx.tar.xz"
     },
     {
       "platform": "legacy",
-      "os": "windows",
+      "os": "linux",
       "branch": "latest",
-      "build": 38621,
+      "build": 38784,
       "gameBuild": 3889,
-      "file": "server.7z",
-      "url": "https://cfx-downloads.akamaized.net/prod/01a23105-cc85-75d8-8980-f66dba58e2d1/server.7z"
+      "file": "fx.tar.xz",
+      "url": "https://cfx-downloads.akamaized.net/prod/01a2500a-97d1-797b-852c-e6b924a6a8c2/fx.tar.xz"
     },
     {
       "platform": "legacy",
@@ -99,33 +126,6 @@
       "gameBuild": 3889,
       "file": "fx.tar.xz",
       "url": "https://cfx-downloads.akamaized.net/prod/01a23106-6b53-78ac-9777-6af1653c9844/fx.tar.xz"
-    },
-    {
-      "platform": "legacy",
-      "os": "linux",
-      "branch": "latest",
-      "build": 38758,
-      "gameBuild": 3889,
-      "file": "fx.tar.xz",
-      "url": "https://cfx-downloads.akamaized.net/prod/01a23106-3bff-7c2f-96fd-3fa079bfbc48/fx.tar.xz"
-    },
-    {
-      "platform": "legacy",
-      "os": "linux",
-      "branch": "latest",
-      "build": 38731,
-      "gameBuild": 3889,
-      "file": "fx.tar.xz",
-      "url": "https://cfx-downloads.akamaized.net/prod/01a23106-0a0a-776a-b2b4-89b111f7a22e/fx.tar.xz"
-    },
-    {
-      "platform": "legacy",
-      "os": "linux",
-      "branch": "latest",
-      "build": 38621,
-      "gameBuild": 3889,
-      "file": "fx.tar.xz",
-      "url": "https://cfx-downloads.akamaized.net/prod/01a23105-d943-7b9a-afe1-a78be3a77e10/fx.tar.xz"
     },
     {
       "platform": "enhanced",
